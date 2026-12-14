@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kitkats Haus</string>
+    <string name="title_activity_main">Kitkats Haus</string>
+    <string name="package_name">com.kitkats.haus</string>
+    <string name="custom_url_scheme">com.kitkats.haus</string>
+</resources>
